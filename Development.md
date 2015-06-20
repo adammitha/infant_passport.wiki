@@ -1,5 +1,5 @@
 ##Getting Started#
-Ensure that you've installed all the dependencies necessary for basic Ruby on Rails development. See http://installrails.com for more info. After you've installed all the necessary software, install [GitHub for Windows](https://windows.github.com) in order to access the source code. Once you've installed the software and logged into your GitHub account, clone the `infant-passport` repository to your local machine. 
+Ensure that you've installed all the dependencies necessary for basic Ruby on Rails development; see http://installrails.com for more info. After you've installed all the necessary software, download [GitHub for Windows](https://windows.github.com) in order to access the source code. Once you've installed the software and logged into your GitHub account, clone the `infant-passport` repository to your local machine. 
 
 You will also need to install the [Heroku toolbelt](https://toolbelt.heroku.com/windows) in order to interact with the production and staging servers. Once you've done this, open the command line and `cd` into the directory where you've cloned the app. Run the command `heroku git:remote -a production-infant-passport`. This allows you to push to the production webserver -- however, do not push there unless the group has decided to push out a new release of the app! Should you wish to test the app in a production environment, push to the Heroku staging remote (to be added).
 
@@ -10,5 +10,9 @@ Once you've made all the necessary changes, run `git commit -a -m "Commit messag
 
 ##Editing the Code#
 ###First Steps#
-After cloning the code to your local machine for the first time, it is necessary to install all the required Ruby gems for development. Open the command line, `cd` into the app directory and run `bundle install` to download the relevant dependencies.
+After cloning the code to your local machine for the first time, it is necessary to install all the required Ruby gems for development. Open the command line, `cd` into the app directory and run `bundle install` to download the relevant dependencies. You are now ready to begin development!
 
+###Best Practices#
+Since this is a collaborative project, ensure that you adequately comment your code so that others may build upon it. For major additions, create a new page on the wiki which outlines what you did and how you did it, including any vendor code or new gems you may have added to the app.
+
+When adding a new gem, don't install it via `gem install my-gem`. This only installs it on your local machine, at doesn't tell Heroku to install it before deploying the app on the production server. Instead, add the app to the `Gemfile` under the appropriate group (development, test or production) and run bundle install. This ensures that everyone has the most up-to-date set of dependencies.
