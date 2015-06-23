@@ -17,4 +17,4 @@ After cloning the code to your local machine for the first time, it is necessary
 ###Best Practices#
 Since this is a collaborative project, ensure that you adequately comment your code so that others may build upon it. For major additions, create a new page on the wiki which outlines what you did and how you did it, including any vendor code or new gems you may have added to the app.
 
-When adding a new gem, don't install it via `gem install my-gem`. This only installs it on your local machine, and doesn't tell Heroku to install it before deploying the app on the production server. Instead, add the app to the `Gemfile` and run bundle install. This ensures that everyone has the most up-to-date set of dependencies.
+When adding a new gem, don't install it via `gem install my-gem`. This only installs it on your local machine, and doesn't tell Heroku to install it before deploying the app on the production server. Instead, add the gem to the `Gemfile` and run bundle install. This ensures that everyone has the most up-to-date set of dependencies.
