@@ -8,7 +8,7 @@ _N.B._ You can rename the Heroku remotes using the command `git remote rename ol
 ##Source Control#
 Before you begin working on the application, ensure you have the most up-to-date version of the codebase by running `git pull origin master` from the command line. If you are only making minor changes or bug fixes you can make changes on the main branch. However, any feature additions or major alterations should be done on a separate branch -- run `git checkout -b my-branch` in order to create a new branch. 
 
-Once you've made all the necessary changes, run `git commit -a -m "Commit message"` to commit your changes to your local repository. Ensure that your commit message is sufficiently descriptive that the other team members are able to understand what you did. Then run `git checkout master` to switch back to the master branch, followed by `git merge my-branch` in order to merge your changes back into the main branch. Finally, run `git push origin master` to push your changes back to the GitHub repository. 
+Once you've made all the necessary changes, run `git add -A` to add all new files to git, then `git commit -a -m "Commit message"` to commit your changes to your local repository. Ensure that your commit message is sufficiently descriptive that the other team members are able to understand what you did. Then run `git checkout master` to switch back to the master branch, followed by `git merge my-branch` in order to merge your changes back into the main branch. Finally, run `git push origin master` to push your changes back to the GitHub repository. 
 
 ##Editing the Code#
 ###First Steps#
